@@ -1,0 +1,18 @@
+# Secrets: never upload
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editors
+.idea/
+.vscode/
+
+# Created when the app runs
+data/faiss_index/
+data/uploads/
+data/page_offsets.json
+logs/
