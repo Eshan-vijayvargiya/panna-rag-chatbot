@@ -6,6 +6,8 @@ Everything runs on your own machine. The LLM, embeddings, vector search and data
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688) ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B) ![LangChain](https://img.shields.io/badge/LangChain-RAG-1C3C3C) ![Ollama](https://img.shields.io/badge/Ollama-Llama%203.2-black) ![FAISS](https://img.shields.io/badge/FAISS-vector%20search-orange) ![MySQL](https://img.shields.io/badge/MySQL-storage-4479A1)
 
+**Live demo:** [eshan-panna.streamlit.app](https://eshan-panna.streamlit.app) (cloud version in [`cloud/`](cloud/): same answer and citation rules, with a hosted model on Groq instead of Ollama because free hosts can't run local models)
+
 <!-- Screenshot: run the app, take a screenshot, save it as docs/screenshot.png, then uncomment the next line -->
 <!-- ![Panna screenshot](docs/screenshot.png) -->
 
